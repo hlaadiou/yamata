@@ -189,7 +189,7 @@ case "${1:-}" in
 		;;
 	--uninstall)
 		remove_path_lines
-		echo "Removed the yamata PATH line from ~/.zshrc and ~/.bashrc"
+		echo "Removed the yamata PATH line from supported shell startup files"
 		exit 0
 		;;
 	code)
